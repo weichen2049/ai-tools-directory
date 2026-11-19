@@ -50,6 +50,20 @@
       "categoryId": "ai-image"
     },
     {
+      "id": "seedream-5-5",
+      "name": "Seedream 5.5",
+      "url": "https://seed.bytedance.com/en/seedream5_5",
+      "summary": "通过文字描述生成图片，或上传照片后用文字修改背景、服装和道具，方便逐步调整画面细节。",
+      "categoryId": "ai-image"
+    },
+    {
+      "id": "gpt-image2",
+      "name": "GPT Image 2",
+      "url": "https://gpt-image2.net/",
+      "summary": "通过文字或参考图片生成、编辑图像，支持最高 4K 输出，可用于海报、产品图和带文字的视觉素材。",
+      "categoryId": "ai-image"
+    },
+    {
       "id": "runway",
       "name": "Runway",
       "url": "https://runwayml.com/",

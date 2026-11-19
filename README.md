@@ -14,6 +14,8 @@
 | [Gemini 图像生成](https://gemini.google/overview/image-generation/) | 通过对话生成图片，或上传参考图，按文字指令调整画面。 |
 | [稿定 AI](https://www.gaoding.com/ai) | 结合 AI 图片创作与在线设计，制作海报、电商图片和社交媒体素材。 |
 | [Craiyon](https://www.craiyon.com/) | 输入文字生成图片，探索照片、插画、动漫等不同视觉风格。 |
+| [Seedream 5.5](https://seed.bytedance.com/en/seedream5_5) | 通过文字描述生成图片，或上传照片后用文字修改背景、服装和道具，方便逐步调整画面细节。 |
+| [GPT Image 2](https://gpt-image2.net/) | 通过文字或参考图片生成、编辑图像，支持最高 4K 输出，可用于海报、产品图和带文字的视觉素材。 |
 
 ## AI 生视频
 
