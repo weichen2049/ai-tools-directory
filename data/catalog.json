@@ -64,6 +64,13 @@
       "categoryId": "ai-image"
     },
     {
+      "id": "ai-image-editor",
+      "name": "AI Image Editor",
+      "url": "https://aggiii.com/ai-image-editor",
+      "summary": "通过文字描述编辑照片，可更换背景、去除物体并调整画面细节，在浏览器中在线使用。",
+      "categoryId": "ai-image"
+    },
+    {
       "id": "runway",
       "name": "Runway",
       "url": "https://runwayml.com/",
