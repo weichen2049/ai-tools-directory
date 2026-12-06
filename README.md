@@ -16,6 +16,7 @@
 | [Craiyon](https://www.craiyon.com/) | 输入文字生成图片，探索照片、插画、动漫等不同视觉风格。 |
 | [Seedream 5.5](https://seed.bytedance.com/en/seedream5_5) | 通过文字描述生成图片，或上传照片后用文字修改背景、服装和道具，方便逐步调整画面细节。 |
 | [GPT Image 2](https://gpt-image2.net/) | 通过文字或参考图片生成、编辑图像，支持最高 4K 输出，可用于海报、产品图和带文字的视觉素材。 |
+| [AI Image Editor](https://aggiii.com/ai-image-editor) | 通过文字描述编辑照片，可更换背景、去除物体并调整画面细节，在浏览器中在线使用。 |
 
 ## AI 生视频
 
