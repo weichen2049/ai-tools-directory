@@ -71,6 +71,13 @@
       "categoryId": "ai-image"
     },
     {
+      "id": "imageeditor-ai",
+      "name": "Image Editor AI",
+      "url": "https://imageeditor-ai.com/",
+      "summary": "上传图片后用一句话描述要改的地方，可去除物体、更换背景、调整色调或画面风格，下载前可与原图对比。",
+      "categoryId": "ai-image"
+    },
+    {
       "id": "runway",
       "name": "Runway",
       "url": "https://runwayml.com/",
