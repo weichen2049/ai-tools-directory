@@ -106,6 +106,13 @@
       "categoryId": "ai-video"
     },
     {
+      "id": "spokesx",
+      "name": "SpokesX",
+      "url": "https://www.spokesx.com/",
+      "summary": "面向品牌与营销团队的 AI 口播视频创作工作台，支持复用数字人演员、结合实拍素材与提示词画面制作短视频，并提供免登录口播计时、安全区与字幕节奏检查工具。",
+      "categoryId": "ai-video"
+    },
+    {
       "id": "higgsfield",
       "name": "Higgsfield",
       "url": "https://higgsfield.ai/",

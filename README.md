@@ -29,6 +29,7 @@
 | [可灵 AI](https://klingai.kuaishou.com/) | 快手推出的 AI 视频创作工具，支持根据文字描述或参考图片生成视频。 |
 | [通义万相](https://wan.video/) | 阿里推出的 AI 视觉创作平台，支持文字生成视频、图片生成视频和图像创作。 |
 | [Topview T1](https://topview-t1.net/) | 据 Topview 官方介绍，视频效果接近 Seedance 2.5，1080p 生成成本降低约 60%。 |
+| [SpokesX](https://www.spokesx.com/) | 面向品牌与营销团队的 AI 口播视频创作工作台，支持复用数字人演员、结合实拍素材与提示词画面制作短视频，并提供免登录口播计时、安全区与字幕节奏检查工具。 |
 
 ## 图像&视频 All In One
 
