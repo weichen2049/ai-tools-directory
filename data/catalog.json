@@ -85,6 +85,13 @@
       "categoryId": "ai-image"
     },
     {
+      "id": "nano-banana-3-me",
+      "name": "Nano Banana 3",
+      "url": "https://nanobanana-3.me/",
+      "summary": "输入文字描述生成图片，或上传照片并用文字说明想要的修改，生成前可选画幅比例、输出分辨率和图片数量。",
+      "categoryId": "ai-image"
+    },
+    {
       "id": "runway",
       "name": "Runway",
       "url": "https://runwayml.com/",
