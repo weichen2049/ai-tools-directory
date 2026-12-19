@@ -51,6 +51,7 @@
 | [DeepSeek](https://www.deepseek.com/) | 支持中文问答、推理和代码生成，帮助梳理思路、理解问题与辅助开发。 |
 | [Perplexity](https://www.perplexity.ai/) | 搜索并整理网页信息，回答问题时提供来源链接，便于查阅和核实。 |
 | [Cursor](https://cursor.com/) | 在代码编辑器中使用 AI，理解项目、编写代码、修改功能与排查错误。 |
+| [Health Vietnam](https://healthvietnam.com/) | 面向 AI 助手与用户的多语言健康科普与临床计算工具平台，提供远程 MCP 服务、Agent Skills 与浏览器端临床/营养计算器。 |
 
 ## 开源项目学习
 
