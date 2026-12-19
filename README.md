@@ -18,6 +18,7 @@
 | [GPT Image 2](https://gpt-image2.net/) | 通过文字或参考图片生成、编辑图像，支持最高 4K 输出，可用于海报、产品图和带文字的视觉素材。 |
 | [AI Image Editor](https://aggiii.com/ai-image-editor) | 通过文字描述编辑照片，可更换背景、去除物体并调整画面细节，在浏览器中在线使用。 |
 | [Image Editor AI](https://imageeditor-ai.com/) | 上传图片后用一句话描述要改的地方，可去除物体、更换背景、调整色调或画面风格，下载前可与原图对比。 |
+| [Nano Banana 3](https://nanobanana3-ai.org/) | 在线 AI 图像生成与照片编辑工具，支持文生图与图生图，上传照片用文字描述即可修改画面细节。 |
 
 ## AI 生视频
 
