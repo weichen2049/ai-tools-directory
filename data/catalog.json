@@ -78,6 +78,13 @@
       "categoryId": "ai-image"
     },
     {
+      "id": "nano-banana-3",
+      "name": "Nano Banana 3",
+      "url": "https://nanobanana3-ai.org/",
+      "summary": "在线 AI 图像生成与照片编辑工具，支持文生图与图生图，上传照片用文字描述即可修改画面细节。",
+      "categoryId": "ai-image"
+    },
+    {
       "id": "runway",
       "name": "Runway",
       "url": "https://runwayml.com/",
